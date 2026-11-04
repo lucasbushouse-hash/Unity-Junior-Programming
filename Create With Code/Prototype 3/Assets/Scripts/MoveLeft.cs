@@ -4,6 +4,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 {
     private float speed = 30.0f;
     private PlayerController playerControllerScript;
+    private float leftBound = -15;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -16,6 +17,11 @@ public class NewMonoBehaviourScript : MonoBehaviour
         if (playerControllerScript.gameOver == false)
         {
             transform.Translate(Vector3.left * speed * Time.deltaTime);
+
+            if (transform.position.x < leftBound)
+            {
+              Destroy(gameObject);
+            }
         }
     }
 }
