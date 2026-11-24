@@ -7,9 +7,8 @@ public class PlayerController : MonoBehaviour
      public float turnSpeed;
      //Input System action exposed in INspector for binding (WASD / Arrow keys)
      public InputAction moveAction;
-
-     // Current input value (x = left/right, y = forward/back), kept private for internal use
-     public Vector2 moveInput;
+     
+     public vector2 moveInput;
      
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
