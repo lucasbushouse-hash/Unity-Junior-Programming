@@ -7,6 +7,8 @@ public class PlayerController : MonoBehaviour
     public InputAction jumpAction;
     public ParticleSystem explosionParticle;
     public ParticleSystem dirtParticle;
+    public AudioClip jumpSound;
+    public AudioClip crashSound;
     public float jumpForce = 10.0f;
     public float gravityModifier;
     public bool isOnGround = true;

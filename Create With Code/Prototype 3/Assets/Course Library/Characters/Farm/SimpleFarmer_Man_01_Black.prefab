@@ -494,6 +494,8 @@ MonoBehaviour:
     m_Flags: 0
   explosionParticle: {fileID: 1021719772124038963}
   dirtParticle: {fileID: 4860536107954457946}
+  jumpSound: {fileID: 8300000, guid: 113ee460fadc340e4957a7404a9fbb27, type: 3}
+  crashSound: {fileID: 8300000, guid: 913d6445ee8cc4152a9c18da590ee203, type: 3}
   jumpForce: 700
   gravityModifier: 3
   isOnGround: 1
