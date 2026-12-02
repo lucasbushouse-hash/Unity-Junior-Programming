@@ -2,15 +2,17 @@ using UnityEngine;
 
 public class NewMonoBehaviourScript : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+        private InputSystem_Actions controls;
+
+    void Awake()    
     {
-        
+        controls = new InputSystem_Actions();
     }
 
-    // Update is called once per frame
-    void Update()
+  
+    private void OnEnable()
     {
-        
+        controls.Player.Enable();
+        Debug.Log(controls.Player.Move);
     }
 }
