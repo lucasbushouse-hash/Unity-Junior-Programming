@@ -3,12 +3,14 @@ using UnityEngine;
 public class PlayerControl : MonoBehaviour
 {
      private InputSystem_Actions controls;
+     private Rigidbody playerRb;
 
-        public float rotationSpeed =150f;
+        public float playerSpeed =150f;
 
     void Awake()    
     {
         controls = new InputSystem_Actions();
+        playerRb = GetComponent<Rigidbody>();
     }
 
   
@@ -24,6 +26,6 @@ public class PlayerControl : MonoBehaviour
 
         float forwardInput = moveInput.y;
         
-        transform.Rotate(Vector3.up, forwardInput * rotationSpeed * Time.deltaTime);
+        playerRb.AddForce(Vector3.forward * forwardInput * playerSpeed * Time.deltaTime);
     }
 }
