@@ -132,6 +132,7 @@ GameObject:
   - component: {fileID: 121159579}
   - component: {fileID: 121159578}
   - component: {fileID: 121159577}
+  - component: {fileID: 121159582}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -259,6 +260,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &121159582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 121159576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bbedbe430aa8044b8bf91ac1284d97b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerControl
+  playerSpeed: 1000
 --- !u!1001 &245963551
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -682,6 +696,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d13fbe5f9696fd4d8ddb612b1c144c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  rotationSpeed: 150
 --- !u!1001 &7305732181041295649
 PrefabInstance:
   m_ObjectHideFlags: 0
