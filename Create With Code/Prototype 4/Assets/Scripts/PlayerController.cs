@@ -5,6 +5,7 @@ public class PlayerControl : MonoBehaviour
      private InputSystem_Actions controls;
      private Rigidbody playerRb;
      private GameObject focalPoint;
+     public bool hasPowerup = false;
 
         public float playerSpeed =150f;
 
@@ -30,4 +31,14 @@ public class PlayerControl : MonoBehaviour
         
         playerRb.AddForce(focalPoint.transform.forward* forwardInput * playerSpeed * Time.deltaTime);
     }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Powerup"))
+        {
+            hasPowerup = true;
+            Destroy(other.gameObject);
+        }
+    }
+
 }
